@@ -1,6 +1,0 @@
-[
-  "main2.py::testaddnegativenum",
-  "main2.py::testaddpositivenum",
-  "main2.py::testdiv",
-  "main2.py::testdivbyzero"
-]
