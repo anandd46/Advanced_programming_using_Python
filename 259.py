@@ -6,6 +6,7 @@
 # print("Height of the tree is:",h,"metres")
 
 
+
 # suppose a drone travels 100 m at an angle of 30degree
 # above the horizontal.find its vertical displacement
 import math
